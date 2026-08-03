@@ -1,0 +1,14 @@
+{
+  "name": "design-stack",
+  "description": "One skill that chains your design/UI skills together — UI/UX Pro Max, Frontend Design, Impeccable, Awesome Design, and anything else you add — so you say one thing instead of naming each skill individually.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Veeral Patel",
+    "url": "https://instagram.com/veeralspatel"
+  },
+  "homepage": "https://github.com/veeralspatel/design-stack",
+  "repository": "https://github.com/veeralspatel/design-stack",
+  "license": "MIT",
+  "keywords": ["design", "ui", "ux", "frontend", "orchestrator", "audit"],
+  "skills": "./skills"
+}
